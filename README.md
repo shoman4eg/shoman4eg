@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [shoman4eg/dowelcraft](https://github.com/shoman4eg/dowelcraft) - Cabinet furniture design: parts, sheet cutting, drilling, drawings. Opens and exports Bazis-Mebelshchik models. Desktop app, CLI and MCP server for AI. Early alpha. (6 days ago)
+- [shoman4eg/dowelcraft](https://github.com/shoman4eg/dowelcraft) - Cabinet furniture design: parts, sheet cutting, drilling, drawings. Opens and exports Bazis-Mebelshchik models. Desktop app, CLI and MCP server for AI. Early alpha. (1 week ago)
 - [shoman4eg/moy-nalog](https://github.com/shoman4eg/moy-nalog) - Неофициальный php API клиент lknpd.nalog.ru (&#34;Мой Налог&#34;)  (1 week ago)
 - [packstub/filament-flow](https://github.com/packstub/filament-flow) - Visual workflow automation for Filament panels: triggers, conditions and actions drawn on a canvas, run by your queue. (1 week ago)
 - [samehelhawary/phoxite](https://github.com/samehelhawary/phoxite) - PHP and Laravel code intelligence in Rust: an engine, a language server and a VS Code extension. (1 week ago)
@@ -26,16 +26,16 @@
 
 #### ⭐ Recent Stars
 
-- [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) - Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. (2 days ago)
-- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (3 days ago)
-- [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - A simple wake on lan web app written with SvelteKit, Go and PocketBase. (4 days ago)
+- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) - Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 HW-BVH &#43; MetalSR/MetalRR (1 day ago)
+- [yuseferi/drawchi](https://github.com/yuseferi/drawchi) - Every diagram, versioned. A free, local-first Excalidraw workspace that saves each drawing to your browser, GitHub repo, or Google Drive, with version history, conflict-safe sync and offline mode. No account, no server. (1 day ago)
+- [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) -   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. (1 day ago)
+- [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) - Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. (3 days ago)
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (4 days ago)
+- [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - A simple wake on lan web app written with SvelteKit, Go and PocketBase. (5 days ago)
 - [abelnotes/abelnotes](https://github.com/abelnotes/abelnotes) - Handwritten notes for people who write equations. Syncs to your own Nextcloud/WebDAV or Google Drive. Windows · Linux · Android · Web (1 week ago)
 - [Prastavna/cfw-mailbox](https://github.com/Prastavna/cfw-mailbox) - Self-hosted webmail that runs entirely on your Cloudflare account (1 week ago)
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) - Clone any website with one command using AI coding agents (1 week ago)
 - [h3ma209/Blitz](https://github.com/h3ma209/Blitz) - tired of postman? use Blitz! we don&#39;t eat your ram and wallet (1 week ago)
-- [samehelhawary/phoxite](https://github.com/samehelhawary/phoxite) - PHP and Laravel code intelligence in Rust: an engine, a language server and a VS Code extension. (1 week ago)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (2 weeks ago)
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (2 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
