@@ -6,7 +6,7 @@
 - [shoman4eg/dowelcraft](https://github.com/shoman4eg/dowelcraft) - Cabinet furniture design: parts, sheet cutting, drilling, drawings. Opens and exports Bazis-Mebelshchik models. Desktop app, CLI and MCP server for AI. Early alpha. (2 weeks ago)
 - [packstub/filament-flow](https://github.com/packstub/filament-flow) - Visual workflow automation for Filament panels: triggers, conditions and actions drawn on a canvas, run by your queue. (2 weeks ago)
 - [samehelhawary/phoxite](https://github.com/samehelhawary/phoxite) - PHP and Laravel code intelligence in Rust: an engine, a language server and a VS Code extension. (3 weeks ago)
-- [shoman4eg/homebrew-tap](https://github.com/shoman4eg/homebrew-tap) - Homebrew tap for shoman4eg&#39;s tools (1 month ago)
+- [shoman4eg/homebrew-tap](https://github.com/shoman4eg/homebrew-tap) - Homebrew tap for shoman4eg&#39;s tools (2 months ago)
 - [shoman4eg/go-regru](https://github.com/shoman4eg/go-regru) - Go client for REG.API 2 (reg.ru): domains, DNS zones, DNSSEC, services, billing (2 months ago)
 - [bitrix-tools/framework-docs](https://github.com/bitrix-tools/framework-docs) - Официальная документация по фреймворку Bitrix Framework, основной для продуктов &#34;1С-Битрикс: Управление сайтом&#34; и &#34;Битрик24&#34; (4 months ago)
 - [shoman4eg/go-moy-nalog](https://github.com/shoman4eg/go-moy-nalog) - Неофициальный Go API клиент lknpd.nalog.ru (&#34;Мой Налог&#34;)  (4 months ago)
@@ -26,9 +26,9 @@
 
 #### ⭐ Recent Stars
 
-- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (2 days ago)
-- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (2 days ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (2 days ago)
+- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (3 days ago)
+- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (3 days ago)
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (3 days ago)
 - [rison1337/Alisa-ChatGPT-voice-assistant](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant) - Голосовой мост Яндекс Станции Лайт 2 с веб-версией ChatGPT: локальные команды, фоновый браузер, подсветка и автозапуск. (1 week ago)
 - [goiridium/iridium](https://github.com/goiridium/iridium) - HTMX-powered admin panels for Go. (1 week ago)
 - [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) - Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up. (1 week ago)
