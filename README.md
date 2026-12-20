@@ -26,10 +26,10 @@
 
 #### ⭐ Recent Stars
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice &#43; screen agent for macOS that works with any model. (today)
-- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (4 days ago)
-- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (4 days ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (4 days ago)
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice &#43; screen agent for macOS that works with any model. (1 day ago)
+- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (5 days ago)
+- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (5 days ago)
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (5 days ago)
 - [rison1337/Alisa-ChatGPT-voice-assistant](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant) - Голосовой мост Яндекс Станции Лайт 2 с веб-версией ChatGPT: локальные команды, фоновый браузер, подсветка и автозапуск. (1 week ago)
 - [goiridium/iridium](https://github.com/goiridium/iridium) - HTMX-powered admin panels for Go. (1 week ago)
 - [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) - Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up. (1 week ago)
