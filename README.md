@@ -26,16 +26,16 @@
 
 #### ⭐ Recent Stars
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice &#43; screen agent for macOS that works with any model. (1 day ago)
-- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (5 days ago)
-- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (5 days ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (5 days ago)
+- [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google. (1 day ago)
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice &#43; screen agent for macOS that works with any model. (2 days ago)
+- [skrashevich/botmux](https://github.com/skrashevich/botmux) - Web-based command center for managing Telegram bots — multi-bot dashboard, reverse proxy, inter-bot routing, protocol bridges, and LLM-powered smart routing (6 days ago)
+- [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (6 days ago)
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (6 days ago)
 - [rison1337/Alisa-ChatGPT-voice-assistant](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant) - Голосовой мост Яндекс Станции Лайт 2 с веб-версией ChatGPT: локальные команды, фоновый браузер, подсветка и автозапуск. (1 week ago)
 - [goiridium/iridium](https://github.com/goiridium/iridium) - HTMX-powered admin panels for Go. (1 week ago)
 - [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) - Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up. (1 week ago)
 - [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI (1 week ago)
 - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) - Blender MCP, in Rust. 20x faster tool calls. (1 week ago)
-- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) - Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 HW-BVH &#43; MetalSR/MetalRR (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
